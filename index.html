@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooperativa Lanceros de Cagigal de Onoto ↔ Barcelona</title>
+    <style>
+        /* Estilos CSS para la Cooperativa */
+        :root {
+            --color-principal: #004d99; /* Azul fuerte para transporte */
+            --color-secundario: #f4f4f4; /* Fondo claro */
+            --color-acento: #ff9900; /* Naranja para resaltar información */
+            --color-texto: #333333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: var(--color-secundario);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        /* ------------------ Encabezado y Navegación ------------------ */
+        .header {
+            background-color: var(--color-principal);
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        .nav-bar {
+            background-color: #003366; /* Azul más oscuro */
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        .nav-bar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .nav-bar a:hover {
+            background-color: var(--color-acento);
+        }
+
+        /* ------------------ Contenido Principal y Secciones ------------------ */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 77, 153, 0.8), rgba(0, 77, 153, 0.8)), url('https://via.placeholder.com/1200x400?text=Imagen+de+Autobus+o+Camion');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 40px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .hero-section h2 {
+            font-size: 3em;
+            margin-bottom: 15px;
+            border-bottom: 3px solid var(--color-acento);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .hero-section p {
+            font-size: 1.5em;
+            font-weight: 300;
+        }
+
+        /* ------------------ Grid de Servicios ------------------ */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .service-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .icon {
+            font-size: 3em;
+            color: var(--color-principal);
+            margin-bottom: 10px;
+        }
+
+        /* ------------------ Sección de Contacto ------------------ */
+        .contact-section {
+            background-color: var(--color-principal);
+            color: white;
+            padding: 40px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+
+        .contact-section h3 {
+            border-bottom: 2px solid var(--color-acento);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        /* ------------------ Pie de Página ------------------ */
+        .footer {
+            background-color: var(--color-principal);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Cooperativa Lanceros de Cajigal</h1>
+        <p>Tu viaje seguro y confiable entre Onoto y Pto la Cruz (y viceversa)</p>
+    </div>
+
+    <div class="nav-bar">
+        <a href="#ruta">Ruta y Tarifas</a>
+        <a href="#servicios">Nuestros Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+
+    <div class="container">
+
+        <section class="hero-section">
+            <h2>ONOTO ↔ PTO LA CRUZ</h2>
+            <p>Conectando el Municipio Juan Manuel Cagigal con la ciudad de Pto la cruz con el mejor servicio de transporte público de pasajeros y encomiendas.</p>
+        </section>
+
+        <section id="servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <span class="icon">👥</span>
+                    <h3>Transporte de Pasajeros</h3>
+                    <p>Viajes diarios, cómodos y seguros en unidades tipo sedan. Consulta nuestros horarios de salida.</p>
+                </div>
+
+                <div class="service-card">
+                    <span class="icon">📦</span>
+                    <h3>Servicio de Encomiendas</h3>
+                    <p>Envíos rápidos y confiables de paquetes y carga ligera entre Onoto y Pto la Cruz.</p>
+                </div>
+
+                <div class="service-card">
+                    <span class="icon">⏰</span>
+                    <h3>Horarios Fijos</h3>
+                    <p>Salidas puntuales garantizadas desde la parada de Onoto y la ciudad de Pto la Cruz.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ruta" style="margin-top: 40px;">
+            <h2>Ruta y Tarifas</h2>
+            <p>La ruta principal cubre <strong>Onoto</strong>, pasando por <span style="font-weight: bold; color: var(--color-acento);">diversos puntos intermedios</span>, hasta llegar a la ciudad de <strong>Pto la Cruz</strong>.</p>
+
+            <h4 style="margin-top: 20px;">Tarifas Estimadas (Sujeto a cambio):</h4>
+            <ul>
+                <li><strong>Pasajeros:</strong> (Consultar en taquilla)</li>
+                <li><strong>Encomiendas:</strong> Varía según peso y volumen.</li>
+            </ul>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h3>Contáctanos y Reserva</h3>
+            <p>📞 Teléfonos de Contacto:</p>
+            <ul>
+                <li><strong>Onoto:</strong> (0424) 8338220</li>
+                <li><strong>Pto la Cruz:</strong> (0414) 7937704 </li>
+            </ul>
+            <p style="margin-top: 10px;">📧 Correo Electrónico: transonoto2023@gmail.com</p>
+        </section>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2023 Cooperativa La Carretera. RIF: J-50468940-8</p>
+    </div>
+
+</body>
+</html>
